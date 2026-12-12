@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" viewBox="0 0 425 244" width="425" height="244" role="img" aria-label="开环产物为壳聚糖 NH 连到羰基、CH(R)、CH₂、羧基的结构。橙色为十二烯基，蓝色为羧基。">
+<rect x="69" y="53" width="114" height="122" rx="17" fill="#dcf2ec"/><rect x="296" y="54" width="122" height="140" rx="18" fill="#eaf0fc"/>
+<g fill="none" stroke="#193947" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M55 131H74M116 131 155 106 208 137 260 106 312 137"/><path d="M115 131 155 106M151 107V72M159 107V72" stroke="#006d66" stroke-width="3.2"/><path d="M208 137V181" stroke="#a95014"/><path d="M312 137 359 110M308 136V174M316 136V174" stroke="#335aa5"/></g>
+<g font-family="Arial, sans-serif" font-size="24" font-weight="600" text-anchor="middle"><text x="32" y="140" fill="#193947">CS</text><text x="95" y="140" fill="#006d66">NH</text><text x="155" y="65" fill="#006d66">O</text><text x="208" y="205" fill="#a95014">R</text><text x="382" y="115" fill="#335aa5">OH</text><text x="312" y="194" fill="#335aa5">O</text></g>
+<g font-size="17" text-anchor="middle"><text x="110" y="32" fill="#006d66">新酰胺键</text><text x="352" y="32" fill="#335aa5">新羧基</text><text x="208" y="232" fill="#a95014">十二烯基</text></g>
+</svg>

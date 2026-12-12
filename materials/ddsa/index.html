@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="从氨基的动态平衡读懂酸酐开环，再看 50 ℃ 的适用条件，以及判断共价接枝还缺什么证据。"><meta property="og:type" content="article"><meta property="og:title" content="壳聚糖遇上 DDSA，为什么在酸里还能接枝？"><meta property="og:description" content="从氨基的动态平衡读懂酸酐开环，再看 50 ℃ 的适用条件，以及判断共价接枝还缺什么证据。"><title>壳聚糖遇上 DDSA，为什么在酸里还能接枝？｜材料图解</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0;font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;color:#182f38;background:white;--a:#9e3459;--t:#fdf2f3;--l:#edced6}body.ddsa{--a:#006961;--t:#edf8f6;--l:#b5dbd8}a{color:var(--a);text-underline-offset:4px}a:hover{text-decoration:underline}nav,.hero,.post,.end{width:min(92%,1120px);margin:auto}header{border-bottom:1px solid #dfe6e8;background:#fffffff5;position:sticky;top:0;z-index:4}nav{display:flex;align-items:center;gap:1.5rem;height:64px}nav b{font-size:1.12rem;letter-spacing:.09em;margin-right:auto}nav a{font-size:.96rem;color:#35505c;text-decoration:none}nav a[aria-current]{font-weight:700;color:var(--a);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.48em}#line{position:absolute;bottom:-1px;left:0;height:3px;background:var(--a);width:0}main{overflow:hidden}.hero{display:grid;grid-template-columns:1fr 1.08fr;gap:4%;align-items:center;padding:clamp(2rem,6vw,5rem) 0 2.4rem;border-bottom:1px solid #dce3e5}.hero>div{min-width:0}.tag,.caption,.desc,.foot{font-size:.91rem;line-height:1.8;color:#4e626d}.tag{color:var(--a);letter-spacing:.08em;font-weight:700}h1,h2,p{margin:0}h1{font-size:clamp(2.05rem,3.8vw,3.3rem);letter-spacing:-.038em;line-height:1.3;margin:1rem 0 1.3rem;text-wrap:balance}.intro{font-size:clamp(1.1rem,1.6vw,1.27rem);line-height:1.86;color:#40545e;margin-bottom:1.25rem}img{display:block;width:100%;height:auto}figure{margin:2em auto;text-align:center}.hero figure{margin:0}.petals .hero img,figure img{border-radius:12px}.ddsa .hero figure{background:#fff;padding:1rem;border:1px solid var(--l);border-radius:14px}figcaption{margin:.75rem auto 0;text-align:left;font-size:.9rem;line-height:1.7;color:#50656e}article{width:min(90%,720px);margin:2.5rem auto;font-size:1.12rem;line-height:1.97;overflow-wrap:anywhere}article p{margin:1.25rem 0}h2{font-size:clamp(1.42rem,3.2vw,1.85rem);line-height:1.45;letter-spacing:-.02em;margin:2.6rem 0 1rem}blockquote{font-size:1.12em;font-weight:600;line-height:1.8;margin:1.7em 0;padding:.15em 0 .15em 1.12em;border-left:4px solid var(--a);color:var(--a)}.ddsa article figure{max-width:555px}button{cursor:pointer;font:inherit;border:1px solid var(--l);border-radius:8px;background:#fff;color:var(--a);font-size:.93rem;padding:.5rem .91rem;line-height:1.5}button:hover{background:var(--t)}figure button{margin-top:.6em}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #2685bf;outline-offset:3px}.model{padding:clamp(1rem,4vw,1.7rem);background:var(--t);margin:2em 0;border-radius:16px;color:#273e45}.model h3{font-size:1.16rem;line-height:1.5;margin:0 0 .7rem}.model .desc{margin:.5rem 0}.model output{color:var(--a);font-variant-numeric:tabular-nums;font-weight:750;font-size:1.6rem;line-height:1.45}.model label{font-size:1rem}.result,.buttons{display:flex;align-items:center;gap:.7rem;justify-content:space-between;flex-wrap:wrap}.result{margin:.85rem 0 .35rem}.meter{height:14px;background:#c6dbdf;border-radius:6px;overflow:hidden;margin:1rem 0}.meter span{display:block;background:var(--a);height:100%}input{font:inherit;accent-color:var(--a);font-size:1.03rem;min-width:0;width:100%;font-variant-numeric:tabular-nums}input[type=number]{border:1px solid var(--l);border-radius:6px;text-align:center;padding:.23em;background:#fff;color:#183242}.nums{display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:.48em;align-items:center;text-align:center;font-size:.98rem}.nums span{font-weight:700}.nums label{text-align:left}.ref{font-size:.96rem;padding-left:1.5rem;line-height:1.65}.ref li{margin:.8rem 0}.ref a{text-decoration-thickness:1px}.end{margin:3rem auto 0;border-top:1px solid #d8e2e4;padding:2rem 0 3rem}.next{font-weight:700;font-size:1.14rem;display:inline-block;margin:.6rem 0 1.3rem}.foot{border-top:1px solid #d8e2e4;margin-top:1.8rem;padding-top:1rem}.notes{font-size:.92rem;line-height:1.65;color:#526970}#feedback{font-size:.9rem;color:var(--a);min-height:1.5em}.nojs{display:none}@media(max-width:780px){.hero{grid-template-columns:auto;gap:1.5rem;width:90%;padding-top:2.2rem}nav{gap:1rem;height:56px;width:90%}nav b{font-size:1rem}nav a{font-size:.9rem}article{font-size:1.06rem;margin-top:1.5rem}h1{font-size:clamp(1.95rem,7vw,2.75rem)}.intro{font-size:1.08rem}blockquote{font-size:1.06em}.model{margin:1.7rem -.25rem}h2{margin-top:2.2rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{header,.buttons,.end,button,#feedback{display:none!important}.hero,article{display:block;width:100%;margin:0;font-size:11pt}.hero figure,figure{max-width:360px;margin:1em auto;break-inside:avoid}h1{font-size:22pt}h2{font-size:15pt;break-after:avoid}p{orphans:3;widows:3}.model{break-inside:avoid}.ref a:after{content:"  " attr(href);font-size:9pt;overflow-wrap:anywhere}}</style><noscript><style>button,.model{display:none}</style></noscript></head>
+<body class="ddsa"><header><nav aria-label="材料图解"><b>材料图解</b><a href="../petals/" >花瓣悬浮</a><a href="../ddsa/" aria-current="page">壳聚糖改性</a></nav><div id="line"></div></header><main><section class="hero"><div><div class="tag">多糖化学  /  开环酰化</div><h1>壳聚糖遇上 DDSA，为什么在酸里还能接枝？</h1><p class="intro">酸能让壳聚糖更容易溶解，也会让参与反应的游离氨基变少。两件事同时发生，酸酐还能接到糖链上吗？</p><div class="caption">2026 年 12 月 12 日　·　AI 辅助创作</div></div><figure><img alt="壳聚糖游离氨基的孤对电子进攻 DDSA 中靠近 R 基的羰基碳，羰基的 π 电子转向氧。" src="r0.svg" width="425" height="244"><figcaption>CS 代表壳聚糖骨架，R 为十二烯基。弯箭头表示电子对移动，浅橙色圆点标出受到进攻的羰基碳。</figcaption></figure></section>
+<article><p>Tikhonov 等在论文中给出过一组反应条件，pH 4.5、50 ℃。如果酸让氨基失去了进攻酸酐的能力，那这场反应又是怎样进行的？答案要从一个随时会变的比例说起。</p>
+<h2>被酸“占住”的氨基，怎么参与反应？</h2>
+<p>壳聚糖链上有许多伯氨基。加入醋酸后，一部分 –NH₂ 接受质子，变成带正电的 –NH₃⁺。链上电荷之间的排斥和水化有助于壳聚糖进入溶液。与此同时，氮上的孤对电子参与了成键，质子化的位点就难以直接进攻酸酐。</p>
+<p>关键在于，这些氨基会在两种状态之间转换。只要平衡中还有游离的 –NH₂，就有机会发生酰化。当一部分游离氨基被消耗，其他位点也可能通过去质子化重新提供 –NH₂。某一瞬间的游离比例，并不限定整场反应的最终取代度。</p>
+<section class="model" aria-label="氨基电离示意"><h3>改变水相 pH，游离氨基比例会怎样？</h3><div class="result"><label for="acid">水相 pH　<b id="reading">4.5</b></label><button type="button" id="reset">恢复示例</button></div><input type="range" id="acid" min="3.5" max="6.5" value="4.5" step="0.1"><div class="result"><output id="answer" aria-live="polite">游离 0.99%</output><span class="desc" id="ion">质子化 99.01%</span></div><div class="meter"><span style="width:0.99%"></span></div><p class="desc">深色为游离部分。教学模型假设水相 pKₐ = 6.5，游离比例为 1 / (1 + 10<sup>6.5 − pH</sup>)。忽略聚电解质效应和析出，不能用于计算含甲醇反应液的真实比例。</p></section>
+<h2>一个五元环打开，链上多了什么？</h2>
+<p>这里的 DDSA 指十二烯基琥珀酸酐，图中以（2-十二烯-1-基）琥珀酸酐为例。看开头的结构图，先找到五元环上的两个羰基。壳聚糖上游离氨基的氮进攻其中一个羰基碳，形成四面体中间体。随后羰基恢复，环内的一根酰基碳与氧之间的键断开。</p>
+<figure><img alt="开环产物为壳聚糖 NH 连到羰基、CH(R)、CH₂、羧基的结构。橙色为十二烯基，蓝色为羧基。" src="r1.svg" width="425" height="244"><figcaption>开环产物的一种连接方式。绿色标出酰胺，蓝色标出羧基，橙色 R 代表疏水长链。图中省略质子转移。</figcaption></figure>
+<p>糖链通过新形成的酰胺键接上了带疏水长链的侧基，另一端留下可电离的羧基。十二烯基中的双键仍然保留。由于两个羰基周围的环境不同，还可能得到另一种连接方向，不能从一张示意图推断两种产物的比例。</p>
+<h2>把 50 ℃ 放回原论文里</h2>
+<p>Tikhonov 等在 2006 年的论文中报告，高分子量壳聚糖与酸酐反应时，使用的是 1% 醋酸水溶液与甲醇按体积 1∶2 混合的体系，文中给出 pH 4.5 和 50 ℃。其中的 1% 指混醇前的醋酸水溶液。</p>
+<figure><img alt="2006年研究中三份低分子量样品侧基含量分别为3、9、16 mol%，经过接枝、酸水解和分离得到，横坐标从零到二十。" src="r3.svg" width="402" height="234"><figcaption>按 Tikhonov 等（2006）表 1 重绘。3%、9% 和 16% 对应接枝后经酸水解、分离所得的三份低分子量样品，不能当作三种温度下的反应收率。</figcaption></figure>
+<p>同一团队在 2008 年报道的另一套体系中，将 1% 醋酸水溶液与甲醇的体积比改为 1∶1。该研究报告的取代度范围为 5–30 mol%，在所测样品中，5 mol% 那组的表面活性和起泡能力最高。追求更高的接枝量，未必能换来更好的使用表现。</p>
+<blockquote>如果把甲醇换成乙醇，或者干脆不加醇，壳聚糖的溶解状态、酸酐的分散和 pH 读数的含义都可能改变。50 ℃ 只能作为有具体出处的条件，不能直接推广成最优温度。</blockquote>
+<h2>同样是“接上 8 个”，为什么有人写 10%？</h2>
+<p>假设 100 个糖单元里有 80 个起初带伯氨基，其中 8 个发生了 N-酰化。按全部糖单元计算，取代度是 8%。按原有伯氨基位点计算，转化比例是 8 除以 80，也就是 10%。比较数据前先核对分母。</p>
+<figure><img alt="100 个糖单元中有八十个初始伯胺位点，理想情况下八个被接枝，七十二个未反应，二十个为原有乙酰化单元" src="r2.svg" width="380" height="119"><figcaption>计数示例。橙色 8 个为已接枝位点，深绿色 72 个为剩余伯氨基，灰蓝色 20 个为原有乙酰化单元。</figcaption></figure>
+<h2>酸酐峰消失了，算接枝成功了吗？</h2>
+<p>水也能使酸酐开环，醇则可能生成半酯。部分小分子还会与壳聚糖缔合，跟着聚合物一起被分离出来。因此，酸酐峰消失只能说明酸酐发生了变化，粗产物里看到长链信号也可能来自夹带。</p>
+<p>可以给产物安排三组对照。第一组只有壳聚糖，经历相同的溶剂和温度处理。第二组只有试剂和溶剂，用来检查酸酐自身的变化。第三组将已水解的酸酐与壳聚糖物理混合，再走同样的纯化流程，观察小分子能否被洗掉。</p>
+<p>比较纯化前后和末次洗液的信号，再检查伯氨基是否相应减少。若要区分氨基上的酰胺与羟基上的酯，还需要能分辨连接位置的核磁等结构证据。单个红外峰不足以给出这个结论。</p>
+<blockquote>读这类论文时，试着给每个数字补上它的对象。温度属于哪套溶剂，百分数除以什么，光谱又来自哪一步纯化后的样品？</blockquote>
+<p>本文讨论文献与反应原理。甲醇易燃、有毒，可经皮肤吸收。文中的条件不构成实验操作规程，请勿在家庭环境尝试。</p>
+<h2>参考资料</h2><ol class="ref"><li><a href="https://doi.org/10.1016/j.carbpol.2005.10.021" target="_blank" rel="noopener noreferrer">Tikhonov 等，Carbohydrate Polymers（2006）· 反应条件及表 1</a></li>
+<li><a href="https://doi.org/10.1016/j.reactfunctpolym.2007.11.002" target="_blank" rel="noopener noreferrer">Tikhonov 等，Reactive and Functional Polymers（2008）· 取代度与表面性能</a></li>
+<li><a href="https://doi.org/10.1021/bm700520m" target="_blank" rel="noopener noreferrer">Filion 等，Biomacromolecules（2007）· 壳聚糖电离与溶解性</a></li>
+<li><a href="https://doi.org/10.3390/s21113935" target="_blank" rel="noopener noreferrer">Deleebeeck 等，Sensors（2021）· 混合溶剂中的 pH 测量</a></li>
+<li><a href="https://doi.org/10.1016/j.carpta.2024.100498" target="_blank" rel="noopener noreferrer">Morandi 等（2024）· 壳寡糖酰化与定量核磁方法</a></li>
+<li><a href="https://www.cdc.gov/niosh/npg/npgd0397.html" target="_blank" rel="noopener noreferrer">NIOSH · 甲醇危害资料</a></li></ol><div class="foot">本文由 AI 辅助整理和绘图。示意图与计算示例仅用于解释原理，文献数据已注明出处。</div></article></main>
+<footer class="end"><div class="notes">继续阅读</div><a class="next" href="../petals/">沐浴露里的花瓣，为什么能悬在半空？</a><div class="buttons"><button type="button" id="copy">复制图文正文</button><button type="button" id="print">打印或保存 PDF</button></div><div role="status" id="feedback"></div></footer>
+<script>const $=id=>document.getElementById(id);
+const fields=[...document.querySelectorAll('.model input')];
+const delta=(v)=>{let s=v[0]+v[1]+v[2],t=v[3]+v[4]+v[5];return {s,t,d:s&&t?50*v.slice(0,3).reduce((r,n,i)=>r+Math.abs(n/s-v[i+3]/t),0):null}};
+function update(){
+ if($('acid')){
+  let ph=+$('acid').value,free=100/(1+10**(6.5-ph));
+  $('reading').textContent=ph.toFixed(1);
+  $('answer').textContent='游离 '+free.toFixed(2)+'%';
+  $('ion').textContent='质子化 '+(100-free).toFixed(2)+'%';
+  document.querySelector('.meter span').style.width=free+'%';
+ }else{
+  if(fields.some(n=>!n.value.trim()||!n.validity.valid)){ $('answer').textContent='请检查片数';$('explain').textContent='各格填写 0 至 99999 的整数。';return }
+  const {s,t,d}=delta(fields.map(n=>+n.value));
+  $('answer').textContent=d===null?'暂无结果':'D = '+d.toFixed(1)+'%';
+  $('explain').textContent=d===null?'两次计数的总片数都需要大于零。':'初始 '+s+' 片，复拍 '+t+' 片。'+(s!==t?'总数有变化，请核对重叠、遮挡或破碎。':'');
+ }
+}
+fields.forEach(n=>n.addEventListener('input',update));
+$('reset').onclick=()=>{fields.forEach(n=>n.value=n.defaultValue);update()};
+update();
+function progress(){const span=document.documentElement.scrollHeight-innerHeight;$('line').style.width=Math.max(0,Math.min(100,span>0?100*scrollY/span:0))+'%'}
+window.addEventListener('scroll',progress,{passive:true});window.addEventListener('resize',progress);window.addEventListener('load',progress);progress();
+$('print').onclick=()=>window.print();
+$('copy').onclick=async()=>{
+ try{
+ const c=document.createElement('div');
+ const lead=document.querySelector('.intro').cloneNode(true);
+ c.append(lead,document.querySelector('.hero figure').cloneNode(true),document.querySelector('article').cloneNode(true));
+ c.querySelectorAll('.model,button,.buttons,#feedback').forEach(e=>e.remove());
+ c.querySelectorAll('img').forEach(e=>{e.src=new URL(e.id==='bottles'?'bottles.png':e.getAttribute('src'),document.baseURI).href;e.style='width:100%;max-width:640px;height:auto;display:block;margin:16px auto;'});
+ c.querySelectorAll('p').forEach(e=>e.style='font-size:16px;line-height:1.9;margin:18px 0;color:#233941;');
+ c.querySelectorAll('figure').forEach(e=>e.style='margin:22px 0;');
+ c.querySelectorAll('figcaption,.foot,li').forEach(e=>e.style='color:#506672;font-size:14px;line-height:1.75;margin:8px 0;');
+ const a=getComputedStyle(document.body).getPropertyValue('--a');
+ c.querySelectorAll('h2').forEach(e=>e.style='font-size:20px;line-height:1.55;font-weight:bold;margin:32px 0 12px;color:'+a);
+ c.querySelectorAll('blockquote').forEach(e=>e.style='font-size:17px;line-height:1.85;font-weight:bold;margin:22px 0;padding:0 0 0 14px;border-left:3px solid '+a+';color:'+a);
+ c.querySelectorAll('a').forEach(e=>e.style='color:'+a);
+ const plain=[...c.querySelectorAll('p,figcaption,blockquote,h2,li,.foot')].map(e=>e.innerText||e.textContent).join('\n\n');
+ await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([c.innerHTML],{type:'text/html'}),'text/plain':new Blob([plain],{type:'text/plain'})})]);
+ $('feedback').textContent='已复制图文正文。若粘贴后缺图，可单独保存原图。';
+ }catch(e){$('feedback').textContent='当前浏览器无法复制图文，请手动选择正文复制。'}
+};</script>
+</body></html>
