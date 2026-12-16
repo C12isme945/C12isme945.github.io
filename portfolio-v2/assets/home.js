@@ -81,7 +81,7 @@
   document.addEventListener('click',e=>{if(!menu.contains(e.target))toggleMenu(false);});
   document.addEventListener('keydown',e=>{if(e.key==='Escape' && nav.classList.contains('open')) {toggleMenu(false);menu.focus();}});
   window.matchMedia('(min-width:901px)').addEventListener('change',()=>toggleMenu(false));
-  const links = $$('nav a');
+  const links = $$('nav a[href^="#"]');
   let ticking=false;
   function currentSection(){
     const anchor = links.filter(a => $(a.hash).getBoundingClientRect().top <= Math.max(110,innerHeight*.28)).at(-1);
