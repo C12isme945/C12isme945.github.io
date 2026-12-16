@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>油滴的平均直径变成了约 4 倍，为什么还没看见油层？｜材料图解</title>
+<meta name="description" content="把同一项研究中两组乳液的平均滴径画到同一个尺度上，分清上浮、并滴和析油。">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#142e50;--blue:#1a578b;--note:#4a6076;--line:#d7dfe6}
+body{margin:0;background:#fffefa;color:var(--ink);font:18px/1.86 'PingFang SC','Microsoft YaHei',system-ui,sans-serif}
+main{width:min(91%,735px);margin:0 auto;padding:20px 0 55px}
+nav,footer,.toggle{display:flex;align-items:center;justify-content:space-between;gap:14px}
+nav,footer,.note,figcaption{font-size:15px;line-height:1.75;color:var(--note)}
+nav{padding-bottom:14px;border-bottom:1px solid var(--line);letter-spacing:.03em}
+a{color:var(--blue);text-underline-offset:.22em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+a:hover{color:#a03d0f}
+h1,h2{font-family:'Source Han Serif SC Heavy','Noto Serif SC','Songti SC',serif;line-height:1.38;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(24px,6.4vw,42px);margin:28px 0 18px}
+h1 span{display:inline-block;white-space:nowrap}h1 span:last-child{display:block}@media(max-width:370px){h1 span{display:block}}h2{margin:32px 0 11px;font-size:clamp(22px,4vw,28px)}
+p{margin:0 0 15px}
+figure{margin:24px 0 22px}
+svg{display:block;width:100%;height:auto;overflow:hidden;border-radius:12px}
+svg text{font-family:'Noto Sans SC','Microsoft YaHei',sans-serif;text-anchor:middle;fill:var(--ink)}
+.toggle{justify-content:flex-start;gap:9px;margin-bottom:13px;flex-wrap:wrap}
+button{font:inherit;font-size:16px;color:var(--ink);font-weight:700;border:1px solid #8ea8ba;border-radius:30px;padding:9px 19px;cursor:pointer;background:#fff;min-height:44px;line-height:1.35}
+button[aria-pressed="true"]{background:#173e70;border-color:#173e70;color:white}
+:focus-visible{outline:3px solid #c35711;outline-offset:4px}
+.tag{margin-left:auto;color:var(--note);font-size:15px}
+figcaption{margin:9px 0 13px}
+output{display:block;font-weight:650;font-size:18px;line-height:1.75;border-left:3px solid #da8126;padding:2px 0 2px 14px}
+table{border-collapse:collapse;width:100%;font-size:16px;font-variant-numeric:tabular-nums;margin:18px auto 10px;line-height:1.55}
+caption{text-align:left;font-weight:700;font-size:17px;padding-bottom:8px}
+td,th{text-align:right;padding:12px 7px;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}thead{background:#eef4f9}
+sup,sub{line-height:0}strong{font-weight:750;color:#163554}
+.refs{border-top:1px solid var(--line);margin-top:30px;padding-top:22px;font-size:15px;line-height:1.85;overflow-wrap:anywhere}
+footer{padding-top:13px;flex-wrap:wrap;font-size:15px}
+@media(max-width:550px){body{font-size:17px}main{width:90%;padding-top:15px}nav{font-size:14px}h1{margin:20px 0 15px}figure{margin-top:22px}svg{width:108%;margin-left:-4%}button{font-size:15px;padding:8px 16px}.tag{font-size:13px}td,th{padding:10px 5px}table{font-size:15px}.toggle{gap:7px}figcaption,.note{font-size:14px}output{font-size:17px}}
+@media(max-width:360px){.tag{margin-left:0}.toggle{justify-content:center}td,th{font-size:14px;padding:9px 3px}}
+@media print{nav,.toggle,footer{display:none}main{width:100%;font-size:12pt}figure,table{break-inside:avoid}h2{break-after:avoid}}
+</style></head>
+<body><main>
+<nav><a href="../">← 材料图解</a><span>08　乳液观察</span></nav>
+<h1><span>油滴的平均直径</span><span>变成了约 4 倍，</span><span>为什么还没看见油层？</span></h1>
+<p>一瓶乳液放了两个月，底下清了些，瓶口却找不到一层油。里面的油滴还和第一天一样小吗？</p>
+<p>Bai 等人的一项研究里，两组乳液都出现了上浮。把它们的平均滴径画到同一把尺子上，差别就显出来了。</p>
+<figure aria-label="同一尺度下对照两组乳液">
+<div class="toggle" role="group" aria-label="切换样品组">
+<button type="button" data-id="A" aria-pressed="false">A 组</button>
+<button type="button" data-id="B" aria-pressed="true">B 组</button>
+<span class="tag">同一比例 · 直径示意</span>
+</div>
+<svg viewBox="0 0 700 376" role="img" aria-labelledby="figure-title figure-description" xmlns="http://www.w3.org/2000/svg">
+<title id="figure-title">三个时点的平均滴径</title>
+<desc id="figure-description">B 组。24 小时 5.6 微米，第 21 天约 11.5 微米，第 60 天约 23 微米。</desc>
+<defs>
+ <linearGradient id="water" x1="0" x2="0.2" y1="0" y2="1"><stop stop-color="#f3faff"/><stop offset="1" stop-color="#bddbf2"/></linearGradient>
+ <radialGradient id="oil" cx=".36" cy=".29" r=".75"><stop stop-color="#fff8ce"/><stop offset=".4" stop-color="#ffdc68"/><stop offset=".82" stop-color="#ffb72f"/><stop offset="1" stop-color="#da6c16"/></radialGradient>
+ <g id="bead"><circle r="1" fill="url(#oil)" stroke="#b55213" stroke-width=".018"/><path d="M-.76-.31A.82.82 0 0 1-.39-.72" fill="none" stroke="#fff7db" stroke-width=".078" stroke-linecap="round"/><circle cx="-.22" cy="-.80" r=".035" fill="#fff8e6"/><path d="M.83.28A.88.88 0 0 1 .31.83" fill="none" stroke="#ffe179" stroke-width=".045" stroke-linecap="round"/></g>
+</defs>
+<rect width="700" height="376" fill="url(#water)"/>
+<path fill="#ffffff" fill-opacity=".23" d="M0 0H700V66Q590 87 350 65T0 77Z"/>
+<path stroke="#fff" fill="none" stroke-opacity=".72" stroke-width="2" d="M0 78Q115 53 350 67T700 67"/>
+<g font-size="29" font-weight="600"><text x="115" y="46">24 小时</text><text x="350" y="46">第 21 天</text><text x="585" y="46">第 60 天</text></g>
+<g stroke="#507497" stroke-width="1.3" opacity=".45" stroke-dasharray="4 7"><path d="M24 177H676"/></g>
+<use class="orb" href="#bead" transform="translate(115 177) scale(22.4)"/>
+<use class="orb" href="#bead" transform="translate(350 177) scale(46)"/>
+<use class="orb" href="#bead" transform="translate(585 177) scale(92)"/>
+<g font-size="32" font-weight="700"><text class="measure" x="115" y="312">5.6</text><text class="measure" x="350" y="312">约 11.5</text><text class="measure" x="585" y="312">约 23</text></g>
+<text x="350" y="357" style="fill:#345676" font-size="28">表面积加权平均直径（微米）</text>
+</svg>
+<figcaption>圆的直径代表该时点的平均滴径 D<sub>32</sub>。三幅示意共用比例尺，没有跟拍单颗油滴。后两项为读图估值。</figcaption>
+<output id="answer" aria-live="polite">B 组从 5.6 微米变到约 23 微米。23 ÷ 5.6 ≈ 4.1。到了第 60 天，研究者仍没看到析油。</output>
+</figure>
+<h2>油滴大了，怎么还留在水里？</h2>
+<p>想象两滴油在水里相遇，中间的水膜破了。原先的两圈边界变成一圈，两滴油合成了更大的一滴。只要周围还包着水，它就仍是一颗分散在水里的油滴。</p>
+<p>如果油滴只是往上聚，底下也会变清。这叫<strong>上浮</strong>。判断<strong>并滴</strong>，还要看原本分开的油滴是否合到了一起。要找<strong>析油</strong>的证据，记得检查瓶壁上单独的油迹和液面上连成片的油。</p>
+<h2>再对照另一组</h2>
+<p>两组乳液里的葵花籽油都占总质量的 10%，在室温下观察。短甲壳素纳米颗粒的含量按水相质量计，A 组为 0.2%，B 组为 0.005%。</p>
+<table>
+<caption>平均滴径 D<sub>32</sub>，单位为微米</caption>
+<thead><tr><th scope="col">样品</th><th scope="col">24 小时</th><th scope="col">第 21 天</th><th scope="col">第 60 天</th></tr></thead>
+<tbody><tr><th scope="row">A 组</th><td>1.3</td><td>约 1.3</td><td>约 1.5</td></tr>
+<tr><th scope="row">B 组</th><td>5.6</td><td>约 11.5</td><td>约 23</td></tr></tbody>
+</table>
+<p class="note">首个时点对照原文图 3 和补表 S2。后两列取原论文补图 S10b 的标记中心近似值，省略误差线。不同组的起点不同，每组沿自己这一行读。</p>
+<p>A 组上浮后，平均滴径仍在 1 到 2 微米之间。仅凭这些读图值，不能认定细小的差别有统计意义。B 组的变化大得多，作者还对照了显微图，才把它和并滴联系起来。单看一个平均值，算不出油滴合并过几次。</p>
+<h2>瓶壁上的油迹也算线索</h2>
+<p>同一篇论文还有第三组。短甲壳素纳米颗粒降到水相质量的 0.001% 时，研究者在第 7 天就在瓶壁看到了析出的油。等到瓶口出现完整油层才记录，就可能错过这个信号。</p>
+<p>下次拍乳液的静置照片，不妨给瓶壁也拍一张近照。先看油滴去了哪里，再看它们有没有变大，最后找有没有油单独析出。</p>
+<div class="refs"><p><strong>原始研究</strong>　Bai 等，<em>ACS Sustainable Chemistry &amp; Engineering</em>，2019，7，6497–6511。<a href="https://doi.org/10.1021/acssuschemeng.8b04023">论文与补充材料</a></p>
+<p>显微观察见图 4 和图 9，瓶壁观察见第 6508 页。两张显微图的比例尺不同，读图时请先对照标尺。</p>
+<p>《两滴油》观察附录。使用 AI 辅助整理和绘图。圆形和表格根据公开论文绘制，未使用个人实验数据。</p></div>
+<footer><a href="../pickering/">延伸阅读 · 谁在守住一颗液滴？</a><a href="https://www.bilibili.com/opus/1282474326897983491">B 站图文</a><a href="https://zhuanlan.zhihu.com/p/2116688724096503945">知乎图文</a></footer>
+</main>
+<script>
+(function(){
+const buttons=Array.from(document.querySelectorAll('button[data-id]'));
+const orbs=document.querySelectorAll('.orb'), values=document.querySelectorAll('.measure');
+const rows=document.querySelectorAll('tbody tr');
+function display(id){
+ const label=Array.from(rows[id==='A'?0:1].querySelectorAll('td'),e=>e.textContent);
+ const num=label.map(s=>Number(s.replace('约 ','')));
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===id)));
+ orbs.forEach((item,i)=>{
+  item.setAttribute('transform','translate('+(115+235*i)+' 177) scale('+(num[i]*4)+')');
+  values[i].textContent=label[i];
+ });
+ document.getElementById('figure-description').textContent=id+' 组。24 小时 '+label[0]+' 微米，第 21 天'+label[1]+' 微米，第 60 天'+label[2]+' 微米。';
+ document.getElementById('answer').textContent=id==='A'?'A 组虽然上浮，三个时点的平均直径都在 1 到 2 微米之间。换到 B 组，看看同一把尺子上的差别。':'B 组从 5.6 微米变到约 23 微米。23 ÷ 5.6 ≈ '+(num[2]/num[0]).toFixed(1)+'。到了第 60 天，研究者仍没看到析油。';
+}
+buttons.forEach(button=>button.addEventListener('click',()=>display(button.dataset.id)));
+display('B');
+})();
+</script>
+</body></html>
