@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>为什么 FTIR 谱里会突然多出一条 CO₂ 线？ · 材料图解</title>
+<meta name="description" content="同一块样品，为什么在 2350 cm⁻¹ 附近时而出现正峰，时而出现负峰？交换背景和样品光强，看看红外光谱里空气留下的痕迹。">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#173e37;--sub:#49655e;--line:#c7d5cc;--accent:#994622;--cool:#285d70;--paper:#f7f6f0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.88 'PingFang SC','Microsoft YaHei',sans-serif}
+main{max-width:860px;margin:auto;padding:22px clamp(18px,5vw,54px) 46px}
+header,footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;color:var(--sub);font-size:14px}
+header{border-bottom:1px solid var(--line);padding-bottom:15px;letter-spacing:.08em}
+a{color:#096258;text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:3px solid #b56433;outline-offset:4px}
+h1,h2{font-family:Georgia,'Songti SC','Noto Serif CJK SC',serif;line-height:1.34;text-wrap:balance}
+h1{font-size:clamp(31px,5.9vw,52px);margin:34px 0 18px}
+h2{font-size:clamp(23px,3.7vw,29px);margin:42px 0 15px}
+p{margin:0 0 1.1em}strong{font-weight:700}
+.lead{font-size:clamp(18px,2.8vw,21px);line-height:1.72}
+figure{margin:24px 0}
+img{display:block;width:100%;height:auto;border-radius:8px}
+figcaption,.note,.references{color:var(--sub);font-size:14px;line-height:1.75}
+figcaption{margin-top:9px}
+.demo{background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(16px,4vw,29px);margin:24px 0}
+.demo h2{font-size:21px;margin:0 0 5px}
+.readings{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.readings div{border-top:1px solid var(--line);padding-top:12px;font-size:15px;color:var(--sub)}
+.readings b{display:block;font:600 32px/1.3 Georgia,serif;color:var(--ink)}
+output{display:block;font:600 clamp(17px,3.8vw,25px)/1.5 Georgia,serif;color:var(--accent);overflow-wrap:anywhere}
+output[data-state=negative]{color:var(--cool)}
+output[data-state=zero]{color:var(--ink)}
+#interpret{margin-top:7px;font-size:16px}
+.controls{display:flex;flex-wrap:wrap;gap:10px}
+button{font-weight:600;font-family:inherit;font-size:15px;line-height:1.5;cursor:pointer;color:white;background:#195248;border:1px solid #195248;border-radius:8px;padding:11px 16px}
+.controls[hidden]{display:none}button:disabled{opacity:.6;cursor:default}button+button{background:white;color:#195248}button:hover{box-shadow:0 2px 6px #173e3726}
+ol{padding-left:1.55em;margin:0 0 1.2em}li{padding-left:.25em;margin:0 0 .78em}li::marker{color:var(--accent);font-weight:700}
+.references{border-top:1px solid var(--line);margin-top:32px}.references h2{font-size:20px;margin-top:23px}
+footer{margin-top:24px;padding-top:16px;border-top:1px solid var(--line)}
+@media(max-width:450px){.readings{gap:8px}.controls button{flex:1 1 auto;padding:10px 12px}header{font-size:13px}h1{margin-top:26px}}
+@media print{.controls{display:none}body{background:white;color:#222}figure,.demo,li{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header><a href="../">← 材料图解</a><span>07　红外光谱</span></header>
+<article>
+<h1>为什么 FTIR 谱里会突然多出一条 CO₂ 线？</h1>
+<p class="lead">同一块样品前后各扫一次，2350 cm⁻¹ 附近第一次平，第二次却多了一道窄峰。先别急着说“样品变了”。红外光经过样品，也经过空气。</p>
+<figure>
+<img src="co2.png" width="1280" height="720" alt="两条示意曲线在约 2350 cm⁻¹ 处分开。相对采背景时，测样时空气吸收增加会留下正向残差，减少会留下负向残差。">
+<figcaption>把其他条件固定，只看两次扫描之间空气吸收的变化。图中曲线用于说明方向，未采用实验光谱。</figcaption>
+</figure>
+<h2>背景和样品扫描时，光路里有什么变化？</h2>
+<p>用衰减全反射（ATR）附件时，把空晶体在对应设置下采到的背景光强记为 <i>I</i>₀，放上样品后测得的光强记为 <i>I</i>。在同一波数处，吸光度 <strong>A = −log₁₀(I/I₀)</strong>。如果空气中的吸收在两次采集时相同，这部分影响大体会抵消。如果二氧化碳或水汽的影响变了，就可能在比值里留下残余。</p>
+<p>假设样品在这里没有吸收，其他条件也不变。背景读数为 100，测样时空气多吸收了一些，读数变成 90，算得 A ≈ +0.046。把两个读数交换，A 就变成约 −0.046。</p>
+<section class="demo" aria-label="光强比值教学算例">
+<h2>交换读数，看看峰朝哪边</h2>
+<p class="note">教学算例　·　光强采用同一相对单位，仅比较一个波数点。</p>
+<div aria-live="polite" aria-atomic="true">
+<div class="readings"><div>背景光强 I₀<b id="bg">100</b></div><div>测样光强 I<b id="sample">90</b></div></div>
+<output id="result">A = −log₁₀(90 / 100) ≈ +0.046</output>
+<p id="interpret">测样时光强更低，空气吸收的残差向上。</p>
+</div>
+<div class="controls" hidden><button type="button" id="swap">交换两次读数</button><button type="button" id="equal">两次相同</button><button type="button" id="reset">复原</button></div>
+</section>
+<h2>先做三步核查，再解释峰的来源</h2>
+<ol>
+<li><strong>重新采背景。</strong>按仪器规范清洁并检查 ATR 晶体，尽量临近测样时用相同设置重新采背景，保留背景文件和原始谱。</li>
+<li><strong>把两个空晶体单光束谱放在一起看。</strong>若不同时刻的空晶体谱也在同一波数区间出现类似窄结构，先排查空气、背景及仪器条件。即使空晶体谱没有异样，也还需要证据来判断样品是否变化。</li>
+<li><strong>再测同一样品。</strong>记录 ATR 接触与压紧状态，检查异常是否随重采背景而消失或变号。大气校正可辅助判断，原始谱仍需保留。</li>
+</ol>
+<p><strong>约 2350 cm⁻¹ 是排查空气中 CO₂ 的线索。</strong>水汽也能留下细结构，真实样品吸收还可能与干扰叠加。只有异常在新背景和复测后仍稳定，并得到对照或其他证据支持，才进一步判定它来自什么。</p>
+<section class="references">
+<h2>资料与图示说明</h2>
+<p>岛津技术支持介绍了<a href="https://www.shimadzu.com/an/service-support/technical-support/ftir/faq/affect.html">两次采集间环境变化对 FTIR 的影响</a>，并列出<a href="https://www.ssi.shimadzu.com/service-support/faq/ftir/4/index.html">水汽和二氧化碳的常见吸收区域</a>。</p>
+<p>本文由 AI 辅助整理，采用原创原理示意图。光强数字与计算结果均为教学示例，不代表任何样品的实测结果。</p>
+</section>
+</article>
+<footer><a href="../">返回材料图解</a><span>同篇阅读　<a href="https://zhuanlan.zhihu.com/p/2116233931276265410">知乎</a>　<a href="https://www.bilibili.com/opus/1281029925146460160">B 站专栏</a></span></footer>
+</main>
+<script>
+(function(){
+  const el = id => document.getElementById(id)
+  let background = 100, sample = 90
+  function show(b, s){
+    background = b
+    sample = s
+    el('bg').textContent = String(b)
+    el('sample').textContent = String(s)
+    const value = -Math.log10(s / b)
+    const state = value > 0 ? 'positive' : value < 0 ? 'negative' : 'zero'
+    const display = value === 0 ? '= 0.000' : '≈ ' + (value > 0 ? '+' : '−') + Math.abs(value).toFixed(3)
+    el('result').textContent = 'A = −log₁₀(' + s + ' / ' + b + ') ' + display
+    el('result').dataset.state = state
+    el('interpret').textContent = value > 0 ? '测样时光强更低，空气吸收的残差向上。' : value < 0 ? '测样时光强更高，空气吸收的残差向下。' : '光强比为 1。这个算例中，空气吸收的影响抵消。'
+    el('swap').disabled = value === 0
+    el('swap').textContent = value === 0 ? '两次读数相同' : '交换两次读数'
+  }
+  el('swap').onclick = () => show(sample, background)
+  el('equal').onclick = () => show(100, 100)
+  el('reset').onclick = () => show(100, 90)
+  document.querySelector('.controls').hidden = false
+  show(background, sample)
+})()
+</script>
+</body>
+</html>
