@@ -1,0 +1,101 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>一块材料吸住了二氧化碳，为什么还要想办法让它放掉？ · 材料图解</title><meta name="description" content="把海绵拧进水槽，还是拧回桌面？海绵都能接着用，桌面却不同。放出 7 份二氧化碳，下一轮能吸几份，又有多少被收走？"><link rel="canonical" href="https://c12isme945.github.io/materials/capture/"><meta property="og:type" content="article"><meta property="og:title" content="一块材料吸住了二氧化碳，为什么还要想办法让它放掉？"><meta property="og:description" content="把海绵拧进水槽，还是拧回桌面？海绵都能接着用，桌面却不同。放出 7 份二氧化碳，下一轮能吸几份，又有多少被收走？"><meta property="og:url" content="https://c12isme945.github.io/materials/capture/"><meta property="og:image" content="https://c12isme945.github.io/materials/capture/cover.jpg"><meta property="og:image:width" content="1600"><meta property="og:image:height" content="900"><meta property="og:image:alt" content="蓝色多孔材料和二氧化碳分子，吸住了 CO₂ 还要放掉？"><style>*{box-sizing:border-box}
+:root{color-scheme:light;--navy:#163365;--rust:#a6361b;--line:#dcd8d0;--ash:#4a5d72;--paper:#fffdf8}
+body{margin:0;background:var(--paper);color:#23314b;font:18px/1.9 "PingFang SC","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%;line-break:strict}
+main{max-width:778px;padding:20px clamp(17px,4vw,38px) 52px;margin:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:.7em;color:var(--ash);font-size:14px;line-height:1.55}
+header{border-bottom:1px solid var(--line);padding-bottom:12px}footer{padding-top:18px;margin-top:2em;border-top:1px solid var(--line)}
+a{color:#19498d;text-underline-offset:.23em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+header a,footer a{display:inline-block;padding:.6em 0}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #d45028;outline-offset:3px}
+h1,h2{font-family:"Songti SC",STSong,"Noto Serif CJK SC",SimSun,"Microsoft YaHei",serif;text-wrap:balance;color:#162c57}
+h1{margin:1em 0 .68em;font-size:clamp(26px,5.6vw,43px);line-height:1.39;letter-spacing:.01em}
+h1 span{display:inline-block;white-space:nowrap}h2{margin:1.6em 0 .5em;font-size:clamp(22px,3.9vw,28px);line-height:1.55}
+p{margin:.8em 0;overflow-wrap:anywhere}p.lead{font-size:1.1em;line-height:1.88;color:#173d67}p.end{color:var(--navy);font-weight:bold}
+figure{margin:1.45em 0}img{display:block;width:100%;height:auto}figcaption,p.ref,p.note,.hint{font-size:15px;line-height:1.78;color:var(--ash);overflow-wrap:anywhere}
+figcaption{margin:11px 0}p.ref{margin:.75em 0}p.note{padding-top:1em;color:#536276}p.ref a{font-family:Arial,sans-serif}p,figcaption{text-wrap:pretty}.nowrap,.summary b{white-space:nowrap}
+aside{border-block:1.5px solid #8fa2b9;padding:1.15em 0 1em;margin:1.55em 0}
+aside h3{margin:0 0 .22em;color:var(--navy);font-size:1.17em;line-height:1.5}
+.hint{margin:.35em 0 1em}label{display:flex;align-items:baseline;justify-content:space-between;gap:8px;color:#213850;font-size:17px}
+output{font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+input[type=range]{display:block;width:100%;height:44px;margin:0 0 8px;accent-color:#204f99;cursor:pointer}
+#collected{accent-color:var(--rust)}#collected:disabled{cursor:default}
+.summary{margin:.56em 0 .75em;font-size:16px;line-height:1.75;color:#253951}
+.summary b{color:var(--navy);font-size:1.21em}.summary b.hot{color:var(--rust)}
+.strip{position:relative;height:24px;background:#d9e0ee;display:flex;overflow:hidden;border-radius:2px;margin:13px 0 9px}
+.strip::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to right,transparent 0,transparent calc(10% - 2px),var(--paper) calc(10% - 2px),var(--paper) 10%)}
+#remaining{background:#1a4688}#saved{background:#bc401d}#vented{background:repeating-linear-gradient(120deg,#d9e0ee 0,#d9e0ee 6px,#8c9bb0 6px,#8c9bb0 8px)}
+.keys{display:flex;flex-wrap:wrap;gap:6px 15px;align-items:center;font-size:15px;color:#263a59}.keys span{white-space:nowrap}.keys span:before{content:"";display:inline-block;width:12px;height:12px;margin-right:5px;background:#1a4688}.keys span:nth-child(2):before{background:#bc401d}.keys span:nth-child(3):before{background:repeating-linear-gradient(120deg,#d9e0ee 0,#d9e0ee 3px,#74839c 3px,#74839c 5px)}
+button{font:500 15px/1.45 "Microsoft YaHei",sans-serif;cursor:pointer;border:1px solid #8193aa;border-radius:4px;color:var(--navy);background:transparent;padding:10px 14px;min-height:44px}
+button:hover{color:#fff;background:var(--navy)}
+@media(max-width:540px){body{font-size:17px}main{padding-top:12px}h1{line-height:1.5}header,footer{font-size:13px}figure{margin-inline:-10px}figcaption{margin-inline:10px}.hint,.keys,p.ref,p.note{font-size:14px}label{font-size:16px}.keys{gap:4px 12px}}
+@media(max-width:400px){h1{font-size:clamp(21px,6.9vw,26px);letter-spacing:normal}h2{font-size:20px}p.ref a{display:block;width:fit-content;max-width:100%}}@media(max-width:350px){body{font-size:16px}.keys{gap:3px 8px;font-size:13px}.keys span:before{width:10px;height:10px}}
+@media(max-width:285px){h1 span{display:inline;white-space:normal}header,footer{flex-wrap:wrap}}
+@media print{body{font-size:11pt;background:white}main{max-width:none;padding:0}aside,header,footer{display:none}figure{break-inside:avoid;max-width:158mm;margin:10pt auto}h1,h2{break-after:avoid}h1{font-size:22pt}}
+</style></head><body><main id="top"><header><a href="../">← 材料图解</a><span>13　直接空气捕集</span></header><article><h1><span>一块材料吸住了</span><span>二氧化碳，</span><span>为什么还要想办法</span><span>让它放掉？</span></h1>
+<p class="lead">拿海绵擦干桌上的水。把它拧进水槽，海绵还能接着擦。把它拧回桌上呢？海绵一样腾出了地方，桌子却又湿了。</p>
+<p class="p">从空气里抓二氧化碳，也要看两个地方。材料能不能接着用？刚放出来的那股气去了哪里？</p>
+<h2>怎样让它松手？</h2>
+<p class="p">海绵的比方只能帮我们想清楚去向。真要让材料松手，得改变二氧化碳和材料结合的条件。</p>
+<p class="p">Wang 等人研究过一种阴离子交换树脂。它干燥时能从空气中吸收 CO₂，润湿后又会释放。重新干燥，就可以进入下一轮。[1]</p>
+<figure id="fig-1"><img width="1440" height="1060" src="01-flow.png" alt="同一块树脂在较干时从空气中吸收一部分二氧化碳。变湿时让它在另一条气路中释放，导向收集端。"><figcaption>同一块材料的两个时刻。小球表示气流中的 CO₂，数量和孔形只作示意。收集端的气体还可能含有水蒸气和空气。</figcaption></figure>
+<p class="p">让材料恢复下一轮捕集能力，叫作再生。图里特意把两段气流分开，方便在释放时把气体单独接走。换一种材料，湿度这个开关未必管用。</p>
+<h2>一克材料吸了多少？</h2>
+<p class="p">Song 等人研究了另一种材料，把季铵化壳聚糖和聚乙烯醇做成多孔的气凝胶。孔道让空气有机会接触内部表面，表面上的化学基团则参与结合 CO₂。</p>
+<p class="p">他们用湿度变化实现可逆捕集，在 10 至 <span class="nowrap">30 °C</span> 范围内考察容量和速率。论文摘要给出的捕集容量约为 <span class="nowrap">0.18 毫摩尔</span>每克。[2]</p>
+<p class="p">换成质量更直观。<span class="nowrap">1 毫摩尔</span> CO₂ 约重 <span class="nowrap">44 毫克</span>，0.18 乘以 44，约合每克材料捕集 <span class="nowrap">7.9 毫克</span> CO₂。[3]</p>
+<p class="p">这 <span class="nowrap">1 克</span>材料，每轮都能往收集端送去 <span class="nowrap">7.9 毫克</span> CO₂ 吗？我们还得看看释放前后，材料上各有多少。</p>
+<h2>放完以后，还剩多少？</h2>
+<p class="p">下面是一个假设的算例，和论文的实测数字无关。每份代表相同的 CO₂ 量。一块空载的材料第一次吸满 <span class="nowrap">10 份</span>，接着放出 <span class="nowrap">7 份</span>，还留着 <span class="nowrap">3 份</span>。</p>
+<figure id="fig-2"><img width="1440" height="922" src="02-capacity.png" alt="同一刻度下，首轮吸满十份，放出七份后还剩三份，下轮吸到相同上限时只新吸入七份。"><figcaption>三条横带用同一把尺。沿着 3 这条线往下看，第二轮右边的 7 份才是新吸进来的量。</figcaption></figure>
+<p class="p">恢复同样的进气条件，假定材料没有失活，时间也够长。第二次又吸到 <span class="nowrap">10 份</span>，新增的只有 10 减 3，也就是 <span class="nowrap">7 份</span>。</p>
+<p class="p">在给定的吸附和再生条件下，吸附结束和再生结束时，每克材料所带的 CO₂ 量之差，叫作工作容量。[4]</p>
+<h2>出口的 7 份，去了哪里？</h2>
+<p class="p">假如只收到了 <span class="nowrap">5 份</span>，另外 <span class="nowrap">2 份</span>排回空气，材料还是腾出了 <span class="nowrap">7 份</span>。下轮能新吸多少，和这轮收到了多少，可以是两个数。</p>
+<aside hidden id="experiment" aria-labelledby="trial-title">
+<h3 id="trial-title">气体去哪，空位会变吗？</h3>
+<p class="hint" id="terms">满载按 10 份算。先改变放出量，再调其中收进容器的量。</p>
+<label for="released">从材料放出 <output for="released" id="rvalue">7 份</output></label>
+<input id="released" type="range" min="0" max="10" step="1" value="7" aria-describedby="terms">
+<label for="collected">其中收进容器 <output for="collected" id="cvalue">5 份</output></label>
+<input id="collected" type="range" min="0" max="7" step="1" value="5" aria-describedby="terms">
+<div class="strip" aria-hidden="true"><i id="remaining"></i><i id="saved"></i><i id="vented"></i></div>
+<div class="keys"><span id="k1">留存 3</span><span id="k2">收集 5</span><span id="k3">回排 2</span></div>
+<p class="summary" aria-live="polite" aria-atomic="true">下轮可新吸 <b id="next">7 份</b>，收集 <b class="hot" id="caught">5 份</b>。<span id="insight"></span></p>
+<button id="restore" type="button">恢复文中算例</button>
+</aside>
+<p class="p">收进容器的 <span class="nowrap">5 份</span>还要继续追踪。要谈从大气中净移除了多少，得看最终有多少被持久储存，还要扣除制备、运行、运输和储存等环节造成的排放。[5][6]</p>
+<p class="end">下次再看到一条漂亮的吸附曲线，先找放完后停在哪儿，再顺着管子找出口。前者告诉你材料腾出了多少地方，后者提醒你去查碳的去向。</p>
+<h2 id="read-more">资料与读法</h2>
+<p class="ref">[1] Wang 等（2011） · 树脂的干湿循环　<a href="https://doi.org/10.1021/es201180v" rel="noreferrer">10.1021/es201180v</a></p>
+<p class="ref">[2] Song 等（2018） · 气凝胶的捕集量　<a href="https://doi.org/10.1021/acs.iecr.8b00064" rel="noreferrer">10.1021/acs.iecr.8b00064</a></p>
+<p class="ref">[3] NIST · 摩尔质量　<a href="https://webbook.nist.gov/cgi/cbook.cgi?ID=C124389&amp;Units=SI" rel="noreferrer">Chemistry WebBook · CO₂</a></p>
+<p class="ref">[4] Hamdy 等（2021） · 怎样算工作容量　<a href="https://doi.org/10.1039/D1MA00360G" rel="noreferrer">10.1039/D1MA00360G</a></p>
+<p class="ref">[5] IPCC（2022） · 何谓持久移除　<a href="https://www.ipcc.ch/report/ar6/wg3/downloads/outreach/IPCC_AR6_WGIII_Factsheet_CDR.pdf" rel="noreferrer">AR6 WGIII · Carbon Dioxide Removal</a></p>
+<p class="ref">[6] Deutz 与 Bardow（2021） · 全流程能耗与排放　<a href="https://doi.org/10.1038/s41560-020-00771-9" rel="noreferrer">10.1038/s41560-020-00771-9</a></p>
+<p class="note">插图和算例为原创教学示意。文字整理与绘图使用了 AI 辅助。</p></article><footer><a href="../">更多材料问题</a><a href="#top">回到开头 ↑</a></footer></main><script>(function(){
+const el=id=>document.getElementById(id),r=el('released'),c=el('collected');
+function display(){
+const released=Number(r.value);
+c.max=String(released);
+c.disabled=released===0;
+const caught=Math.min(released,Number(c.value));
+c.value=String(caught);
+const stay=10-released,air=released-caught;
+el('rvalue').textContent=released+' 份';
+el('cvalue').textContent=caught+' 份';
+r.setAttribute('aria-valuetext','放出 '+released+' 份，共 10 份');
+c.setAttribute('aria-valuetext','收集 '+caught+' 份，共放出 '+released+' 份');
+el('remaining').style.width=stay*10+'%';
+el('saved').style.width=caught*10+'%';
+el('vented').style.width=air*10+'%';
+el('k1').textContent='留存 '+stay;
+el('k2').textContent='收集 '+caught;
+el('k3').textContent='回排 '+air;
+el('next').textContent=released+' 份';
+el('caught').textContent=caught+' 份';
+el('insight').textContent=released===0?'材料依旧满载，先放出一部分再试。':caught===0?'放出来的气体全回到了空气里。':air===0?'放出的气体都收到了。是否长期储存，还得追踪容器里的气体。':'有 '+air+' 份回到了空气里。只移动第二条滑杆，看下轮还能吸多少。';
+}
+r.addEventListener('input',display);
+c.addEventListener('input',display);
+el('restore').addEventListener('click',()=>{r.value='7';c.max='7';c.value='5';display()});
+display();el('experiment').hidden=false;
+})();</script></body></html>
